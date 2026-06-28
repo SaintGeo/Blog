@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello — how this blog works · G&rsquo;s Blog</title>
+<meta name="description" content="How to write a post on this blog.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<a class="back" href="/">&larr; All posts</a>
+
+<article>
+  <h1>Hello &mdash; how this blog works</h1>
+  <div class="date">June 28, 2026</div>
+
+  <p>This is a post. A post is a single HTML file in the <code>posts/</code> folder.
+  To write a new one, copy this file, rename it, change the words, and add a link
+  to it on the home page. That&rsquo;s the whole system.</p>
+
+  <h2>Text</h2>
+  <p>Write paragraphs inside <code>&lt;p&gt;...&lt;/p&gt;</code> tags. Use
+  <code>&lt;h2&gt;</code> for section headings. Links look
+  <a href="https://www.siegewizard.net">like this</a>.</p>
+
+  <h2>Pictures</h2>
+  <p>Put image files in the <code>media/</code> folder, then drop them in like this.
+  The <code>loading="lazy"</code> bit means the image only downloads when the reader
+  scrolls to it &mdash; keeps the page fast.</p>
+
+  <figure>
+    <img src="/media/example.jpg" alt="Describe the picture here" loading="lazy" width="1200" height="675">
+    <figcaption>An optional caption.</figcaption>
+  </figure>
+
+  <h2>Video (MP4)</h2>
+  <p>Same idea &mdash; put the <code>.mp4</code> in <code>media/</code>. Use
+  <code>preload="none"</code> so the video file isn&rsquo;t downloaded until the
+  reader actually presses play.</p>
+
+  <figure>
+    <video src="/media/example.mp4" controls preload="none" playsinline width="1200" height="675"></video>
+    <figcaption>An optional caption.</figcaption>
+  </figure>
+
+  <p>For a short looping clip with no sound (the lightweight replacement for a GIF),
+  use this instead &mdash; it autoplays silently and loops:</p>
+
+  <figure>
+    <video src="/media/loop.mp4" autoplay loop muted playsinline preload="metadata" width="800" height="450"></video>
+    <figcaption>Muted, looping, GIF-style clip.</figcaption>
+  </figure>
+
+</article>
+
+<footer class="site-foot">
+  &copy; Siege Wizard Interactive &middot; <a href="https://www.siegewizard.net">siegewizard.net</a>
+</footer>
+
+</body>
+</html>

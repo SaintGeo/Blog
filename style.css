@@ -1,0 +1,50 @@
+/* g.siegewizard.net — shared styles. One small file, cached after first load. */
+:root { color-scheme: dark; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0d0d12;
+  color: #e8e8ef;
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 5rem;
+}
+
+a { color: #8a8aff; }
+a:hover { color: #a8a8ff; }
+
+/* Site header / nav */
+.site-head { margin-bottom: 3rem; }
+.site-head a.title { font-size: 1.4rem; font-weight: 800; color: #e8e8ef; text-decoration: none; letter-spacing: -0.02em; }
+.site-head .tag { color: #9a9aae; font-size: 0.95rem; margin-top: 0.2rem; }
+
+/* Post list on the home page */
+.post-list { list-style: none; }
+.post-list li { padding: 1rem 0; border-bottom: 1px solid #20202c; }
+.post-list a.post-link { font-size: 1.15rem; font-weight: 600; color: #e8e8ef; text-decoration: none; }
+.post-list a.post-link:hover { color: #8a8aff; }
+.post-list .date { display: block; color: #6a6a7a; font-size: 0.85rem; margin-top: 0.2rem; }
+
+/* Article content */
+article h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+article .date { color: #6a6a7a; font-size: 0.9rem; margin-bottom: 2rem; }
+article p { margin: 1.1rem 0; }
+article h2 { margin: 2rem 0 0.6rem; font-size: 1.4rem; }
+
+/* Media — responsive, never overflow, lazy-loaded for speed */
+article img,
+article video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.6rem auto;
+  border-radius: 0.6rem;
+}
+figure { margin: 1.6rem 0; }
+figure img, figure video { margin: 0 auto; }
+figcaption { color: #9a9aae; font-size: 0.85rem; text-align: center; margin-top: 0.5rem; }
+
+footer.site-foot { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid #20202c; color: #6a6a7a; font-size: 0.85rem; }
+.back { display: inline-block; margin-bottom: 2rem; color: #8a8aff; text-decoration: none; }
+.back:hover { text-decoration: underline; }
